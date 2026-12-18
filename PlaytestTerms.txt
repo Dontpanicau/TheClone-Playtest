@@ -1,0 +1,56 @@
+THE CLONE   /   SALT REACH   /   B003.9H.3
+FREE WINDOWS PLAYTEST TERMS   /   NOCTRYSS   /   18 DECEMBER 2026
+
+Noctryss is the publisher of this preview. Please read these terms
+before use. By installing or playing you agree to them. If you do
+not agree, do not install or play and delete the downloaded copy.
+
+1. Permission to play
+
+The publisher grants you a personal, non-exclusive licence to
+download, install and play this Windows preview for evaluation.
+You may keep a backup for yourself. The publisher retains rights
+in the game. Some included components belong to their licensors.
+
+2. Footage and feedback
+
+You may capture and share your own gameplay and commentary, including
+on monetised streams and videos, subject to any separate rights in
+material you add. Please identify the game as a prototype. Feedback is
+optional. Check any screenshot, clip or log for personal details
+before sharing it.
+
+3. Game files
+
+Share the official download page. Do not sell, repackage or distribute
+the game or extract its assets for other products. These restrictions
+do not limit rights granted by applicable law or separate third-party
+licences. Keep notices intact. No endorsement by Epic, Microsoft or
+other component providers is implied.
+
+4. Engine and other components
+
+The Unreal Engine technology is licensed only as incorporated in
+the game's executable form and only as needed for permitted use of
+the game. To the fullest extent the law permits, the publisher, Epic
+Games and its affiliates and licensors disclaim all representations,
+warranties, conditions and liabilities relating to that licensed
+technology. This includes implied conditions of merchantability,
+fitness for a particular purpose and non-infringement.
+
+Microsoft runtime components may be used as part of this game on
+Windows, subject to their applicable terms. Rights under any separate
+licence continue to apply. The accompanying notices identify those
+components and their original terms. Where a separate licence grants
+broader rights to a component, those rights are preserved.
+
+5. Preview status
+
+This is unfinished software. Features may change, sessions may fail
+and progress may be lost. Back up important data. Nothing here limits
+rights, guarantees or remedies that cannot legally be excluded.
+
+6. Ending use
+
+You can stop using the playtest and delete your copies at any time.
+If you no longer accept these terms, stop using the game and remove it.
