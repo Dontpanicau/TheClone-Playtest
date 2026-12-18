@@ -2,15 +2,15 @@
 
 **Act One playtest · Windows x64 · Free · Solo or two pilots on one PC**
 
-**Windows download pending.** The build will appear under [Releases](https://github.com/Dontpanicau/TheClone-Playtest/releases) once the upload is complete. **Code → Download ZIP** only downloads this page, the images and the terms.
+## [Download the Windows playtest · 390 MB](https://github.com/Dontpanicau/TheClone-Playtest/releases)
+
+Under **Assets**, select **TheClone_B003_9H3_Win64_Public.zip**. If no release is listed, the download isn’t live yet. **Code → Download ZIP** only contains this page, the screenshots and the terms.
 
 You’re piloting a 128-metre frigate through a city under attack. A freighter cuts across the docks with a fighter on its tail. Can you save it and make it through the Great Dam?
 
 ![The Defender banking over Ward 11 toward the Great Dam under a green storm](Ward11.jpg)
 
 ### First flight
-
-Once the playtest is live, choose **Assets → TheClone_B003_9H3_Win64_Public.zip** (390 MB).
 
 1. Read the [playtest terms](PlaytestTerms.txt). Use Windows 10 or 11 x64 with Direct3D 11 graphics.
 2. Extract the entire `Windows` folder to a writable local directory. Keep the `Engine` and `TheClone` folders together.
