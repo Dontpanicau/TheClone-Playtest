@@ -2,26 +2,27 @@
 
 **Act One playtest · Windows x64 · Free · Solo or two pilots on one PC**
 
-## [Download the Windows playtest · 390 MB](https://github.com/Dontpanicau/TheClone-Playtest/releases)
+## [Download the Windows playtest · 390 MB](https://github.com/Dontpanicau/TheClone-Playtest/releases/download/v0.3.9-h3/TheClone_B003_9H3_Win64_Public.zip)
 
-Under **Assets**, select **TheClone_B003_9H3_Win64_Public.zip**. If no release is listed, the download isn’t live yet. **Code → Download ZIP** only contains this page, the screenshots and the terms.
+The link above downloads the game directly. [Release notes and checksum](https://github.com/Dontpanicau/TheClone-Playtest/releases/tag/v0.3.9-h3) · [Playtest terms](PlaytestTerms.txt)
+
+**Windows 10 or 11, 64-bit · Direct3D 11 · No installer required**
+
+1. Open **Downloads**. Right-click **TheClone_B003_9H3_Win64_Public.zip**, choose **Extract All**, then click **Extract**.
+2. In the extracted folder, open **Windows**. Read **PlaytestTerms.txt** and double-click **TheClone.exe** beside **StartHere.txt**. Keep the folders together.
+3. Choose **Launch flight**. Steer with **WASD**, aim with the mouse and **left-click** to fire. Press **T** to repair.
+
+GitHub’s green **Code → Download ZIP** button only downloads the screenshots, terms and this page.
 
 You’re piloting a 128-metre frigate through a city under attack. A freighter cuts across the docks with a fighter on its tail. Can you save it and make it through the Great Dam?
 
 ![The Defender banking over Ward 11 toward the Great Dam under a green storm](Ward11.jpg)
 
-### First flight
-
-1. Read the [playtest terms](PlaytestTerms.txt). Use Windows 10 or 11 x64 with Direct3D 11 graphics.
-2. Extract the entire `Windows` folder to a writable local directory. Keep the `Engine` and `TheClone` folders together.
-3. Start the top-level **TheClone.exe** beside **StartHere.txt**. This development build is unsigned. Keep Windows protections enabled. If a runtime is missing, see [Microsoft’s Visual C++ x64 runtime page](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
-4. Choose **Launch flight**. For a second pilot, press **View** on another controller at the berth or **F2** for a keyboard guest. Wait for both frigates before launching.
-
 ### Two pilots, one screen
 
 ![Two Defenders fly side by side under Gate 03 with both pilots’ instruments visible](LocalCoop.jpg)
 
-*Local co-op in the Windows build. Bring a second pilot through the docks on the same screen.*
+At the berth, press **View** on a second controller or **F2** for a keyboard guest. Wait until both frigates appear, then choose **Launch flight**.
 
 ### At the helm
 
@@ -43,6 +44,10 @@ Press **3** for Chase or **4** for Cinema. Scroll to change distance and press *
 ![A Defender approaches the glowing tendril across the salt road under the invasion fleet](SaltRoad.jpg)
 
 *The chase camera follows the Defender out onto the flats.*
+
+### Setup help
+
+**StartHere.txt** covers setup, controls and removal. This preview is unsigned. Keep Windows protections enabled. If Windows reports a missing Visual C++ runtime, see [Microsoft’s x64 runtime page](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 
 ### Help shape the next pass
 
