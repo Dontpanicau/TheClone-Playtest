@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="318" viewBox="0 0 1280 318" role="img" aria-label="Noctryss Terminal • The Clone • Salt Reach • Windows playtest archive">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#163338" stroke-width="1" fill="none"/></pattern>
+<linearGradient id="o"><stop stop-color="#02080c"/><stop offset="1" stop-color="#0b292e"/></linearGradient>
+<clipPath id="window"><rect x="636" y="24" width="616" height="270"/></clipPath></defs>
+<rect width="1280" height="318" fill="url(#o)" rx="12"/>
+<g clip-path="url(#window)"><rect width="1280" height="318" fill="url(#grid)"/>
+<g stroke="#36636c" stroke-width="1.5" fill="none"><circle cx="1024" cy="244" r="220"/><circle cx="1024" cy="244" r="160"/><circle cx="1024" cy="244" r="100"/><path d="M1024 23V299M660 244H1248" stroke-dasharray="4 8"/></g>
+<path d="M676 250Q793 237 841 196T962 161Q1041 139 1101 86L1170 65" fill="none" stroke="#8ce8c5" stroke-width="3"/>
+<path d="M1150 60L1192 57L1158 83L1161 69Z" fill="#cffaff"/>
+<g stroke="#ffbe80" stroke-width="3" fill="#0b292e"><circle cx="723" cy="243" r="6"/><circle cx="849" cy="190" r="6"/><circle cx="1024" cy="137" r="6"/></g>
+<g font-family="Consolas,monospace" font-size="16" fill="#f9cc93" letter-spacing="2"><text x="685" y="277">BERTH</text><text x="774" y="163">GREAT DAM</text><text x="1047" y="161">ASCENT</text></g></g>
+<path d="M44 42H78M44 51H68" stroke="#8ce8c5" stroke-width="4"/>
+<g font-family="Consolas,monospace" letter-spacing="3" font-size="19" fill="#8ce8c5"><text x="98" y="53">NOCTRYSS  /  TERMINAL</text><text x="47" y="266" fill="#96b1b7">PLAYTEST ARCHIVE   /   WIN64</text></g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold"><text x="40" y="160" font-size="92" letter-spacing="-3" fill="#effdfc">THE CLONE</text><text x="47" y="209" font-size="32" letter-spacing="10" fill="#8ce8c5">SALT REACH</text></g></svg>
