@@ -1,58 +1,43 @@
-# The Clone · Salt Reach
+![Noctryss Terminal · The Clone · Salt Reach · Windows playtest archive](assets/terminal.svg)
 
-**Act One playtest · Windows x64 · Free · Solo or two pilots on one PC**
+# The Clone • Salt Reach
 
-## [Download the Windows playtest · 390 MB](https://github.com/Dontpanicau/TheClone-Playtest/releases/download/v0.3.9-h3/TheClone_B003_9H3_Win64_Public.zip)
+You’re flying a 128-metre frigate out of a city under attack. A freighter crosses your bow and a fighter drops in behind it. You have a few seconds to decide how much room you need to turn.
 
-The link above downloads the game directly. [Release notes and checksum](https://github.com/Dontpanicau/TheClone-Playtest/releases/tag/v0.3.9-h3) · [Playtest terms](PlaytestTerms.txt)
+**[Windows downloads](https://github.com/Dontpanicau/TheClone-Playtest/releases)  ·  [Report a flight](https://github.com/Dontpanicau/TheClone-Playtest/issues)  ·  [Playtest terms](PlaytestTerms.txt)**
 
-**Windows 10 or 11, 64-bit · Direct3D 11 · No installer required**
+## Start at the berth
 
-1. Open **Downloads**. Right-click **TheClone_B003_9H3_Win64_Public.zip**, choose **Extract All**, then click **Extract**.
-2. In the extracted folder, open **Windows**. Read **PlaytestTerms.txt** and double-click **TheClone.exe** beside **StartHere.txt**. Keep the folders together.
-3. Choose **Launch flight**. Steer with **WASD**, aim with the mouse and **left-click** to fire. Press **T** to repair.
+**[Download Act One • B003.9H.3 • Windows x64 • 390 MB](https://github.com/Dontpanicau/TheClone-Playtest/releases/download/v0.3.9-h3/TheClone_B003_9H3_Win64_Public.zip)**  
+[Read the flight notes and check the download](https://github.com/Dontpanicau/TheClone-Playtest/releases/tag/v0.3.9-h3)
 
-GitHub’s green **Code → Download ZIP** button only downloads the screenshots, terms and this page.
+Choose **Launch flight**, steer with WASD, aim with the mouse and left-click to fire. Tap C for drive and press T to repair. For two pilots on one screen, use F2 at the berth or View on a second controller. Wait until both frigates appear before launching.
 
-You’re piloting a 128-metre frigate through a city under attack. A freighter cuts across the docks with a fighter on its tail. Can you save it and make it through the Great Dam?
+### Run the playtest
 
-![The Defender banking over Ward 11 toward the Great Dam under a green storm](Ward11.jpg)
+1. Download the game ZIP under **Releases**. The green Code button downloads the files for this page.
+2. Right-click the ZIP and choose **Extract All**. Give each build its own folder and keep the files together.
+3. Read **PlaytestTerms.txt** and **StartHere.txt**. For Salt Reach, launch **Windows/TheClone.exe**. 
 
-### Two pilots, one screen
+These are free, unsigned Windows development previews. Keep Windows protections enabled. If Windows reports a missing runtime, see [Microsoft’s Visual C++ redistributable page](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist). Each release includes a SHA-256 checksum.
 
-![Two Defenders fly side by side under Gate 03 with both pilots’ instruments visible](LocalCoop.jpg)
+![The Defender banks over Ward 11 under a green storm](Ward11.jpg)
 
-At the berth, press **View** on a second controller or **F2** for a keyboard guest. Wait until both frigates appear, then choose **Launch flight**.
+### The route through Salt Reach
 
-### At the helm
+| Local co-op | Beyond the Great Dam |
+| :--- | :--- |
+| ![Two pilots under Gate 03](LocalCoop.jpg) | ![The salt road under the invasion fleet](SaltRoad.jpg) |
 
-| Action | Keyboard and mouse | Controller |
-| --- | --- | --- |
-| Steer | WASD | Left stick |
-| Aim | Mouse | Right stick |
-| Fire | Left click | RT |
-| Preselect | Hold Ctrl | Hold LT |
-| Drive | C | RB |
-| Brake | Left Shift | LB |
-| Repair | T | D-pad up |
-| Pause | Esc | Menu |
+*Archive frames from B003.9H.3. Ward 11 and the salt road are scripted Unreal captures. The two-pilot frame comes from the packaged playtest.*
 
-Press **3** for Chase or **4** for Cinema. Scroll to change distance and press **Home** to reset it. Tap drive while steering to shunt. Sweep across targets while firing to mark them.
+### What I’d like to know
 
-### Beyond the Great Dam
+Where did you first lose sight of the route? Did the ship turn when you expected it to? A landmark and a few words about what you were trying to do help more than a score.
 
-![A Defender approaches the glowing tendril across the salt road under the invasion fleet](SaltRoad.jpg)
+[Open a playtest report](https://github.com/Dontpanicau/TheClone-Playtest/issues/new) with your build, camera, input device and pilot count. Remove personal information from screenshots and logs before attaching them.
 
-*The chase camera follows the Defender out onto the flats.*
+---
 
-### Setup help
-
-**StartHere.txt** covers setup, controls and removal. This preview is unsigned. Keep Windows protections enabled. If Windows reports a missing Visual C++ runtime, see [Microsoft’s x64 runtime page](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
-
-### Help shape the next pass
-
-This preview ends on the flats beyond the city. Distant edges can shimmer, the camera sometimes fights your steering during climbs and the flight may hitch after the artillery strike. Online play between separate computers is unverified.
-
-[Report a playtest issue](https://github.com/Dontpanicau/TheClone-Playtest/issues). Where did you lose sight of a target or the route? Include the nearest landmark, camera and pilot count. Check screenshots and logs for personal information first.
-
-Noctryss uses generative AI for code and modelling scripts. The creator directs the art, authors the route and plays the builds. Ward 11 and the salt road are scripted Unreal Engine captures. The two-player shot shows the packaged game.
+**NOCTRYSS  /  Development archive**  
+I direct the art, draw references, author the route and play the builds. I use generative AI for code and modelling scripts. These prototypes show the work in progress.
